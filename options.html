@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Summary Settings</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 24px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    h1 {
+      color: #222;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 10px 16px;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #success-message {
+      display: none;
+      color: green;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>AI Summary Settings</h1>
+
+  <label for="api-key">Gemini API Key</label>
+
+  <input
+    type="password"
+    id="api-key"
+    placeholder="Enter your Gemini API key"
+    autocomplete="off"
+  >
+
+  <p>
+    Get your API key from
+    <a
+      href="https://aistudio.google.com/app/apikey"
+      target="_blank"
+      rel="noopener noreferrer"
+    >Google AI Studio</a>.
+  </p>
+
+  <button id="save-button">Save Settings</button>
+
+  <p id="success-message" role="status"></p>
+
+  <script src="option.js"></script>
+</body>
+</html>
